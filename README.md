@@ -1,5 +1,5 @@
 > [!IMPORTANT]
-> **ARCHIVED LEGACY SNAPSHOT — Superseded by [azil-dev-tech/assigndocai](https://github.com/fazil-dev-tech/assigndocai)**
+> **ARCHIVED LEGACY SNAPSHOT — Superseded by [`fazil-dev-tech/assigndocai`](https://github.com/fazil-dev-tech/assigndocai)**
 >
 > This repository is an early development snapshot preserved for historical reference.
 > For the active Next.js 15 + React 19 + Supabase production platform, please visit:
