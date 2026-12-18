@@ -1,3 +1,12 @@
+> [!IMPORTANT]
+> **ARCHIVED LEGACY SNAPSHOT — Superseded by [azil-dev-tech/assigndocai](https://github.com/fazil-dev-tech/assigndocai)**
+>
+> This repository is an early development snapshot preserved for historical reference.
+> For the active Next.js 15 + React 19 + Supabase production platform, please visit:
+> - **Flagship Source:** [github.com/fazil-dev-tech/assigndocai](https://github.com/fazil-dev-tech/assigndocai)
+> - **Live Web Portal:** [assigndocai.qzz.io](https://assigndocai.qzz.io)
+
+---
 <div align="center">
 
 # ⚡ SaaS AI Assign
